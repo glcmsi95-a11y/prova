@@ -1,0 +1,83 @@
+/* =========================================
+   Reset CSS Moderno
+   ========================================= */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+#root {
+  isolation: isolate;
+}
+
+/* =========================================
+   Design System: Variabili (Premium Nature)
+   ========================================= */
+:root {
+  /* Colori: Base */
+  --bg-primary: #FAF9F6;     /* Off-white molto caldo */
+  --bg-secondary: #F0EEE5;   /* Beige chiaro per card/sfondi secondari */
+  --bg-card: rgba(255, 255, 255, 0.85); /* Sfondo card con opacità per glassmorphism */
+  
+  /* Colori: Testo */
+  --text-primary: #2C3E2D;   /* Verde molto scuro, quasi nero */
+  --text-secondary: #5C715E; /* Verde salvia desaturato per testi secondari */
+  
+  /* Colori: Accenti (Natura) */
+  --accent-primary: #4A6741; /* Verde foglia intenso */
+  --accent-primary-hover: #3D5535;
+  --accent-secondary: #D4A373; /* Terra di siena / Argilla */
+  
+  /* Colori: Stati */
+  --status-water: #4A90E2;   /* Azzurro acqua */
+  --status-healthy: #4CAF50; /* Verde successo */
+  --status-warning: #FFB020; /* Giallo avviso */
+  --status-danger: #E05252;  /* Rosso emergenza (secca) */
+
+  /* Spaziature */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+  --space-12: 3rem;    /* 48px */
+  
+  /* Arrotondamenti (Border Radius) */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Ombre e Profondità (Premium Feel) */
+  --shadow-sm: 0 2px 8px rgba(44, 62, 45, 0.05);
+  --shadow-md: 0 8px 24px rgba(44, 62, 45, 0.08);
+  --shadow-lg: 0 16px 40px rgba(44, 62, 45, 0.12);
+  
+  /* Transizioni */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+}

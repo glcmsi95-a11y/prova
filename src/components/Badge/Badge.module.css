@@ -1,0 +1,33 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.water {
+  background-color: rgba(74, 144, 226, 0.15);
+  color: var(--status-water);
+}
+
+.healthy {
+  background-color: rgba(76, 175, 80, 0.15);
+  color: var(--status-healthy);
+}
+
+.warning {
+  background-color: rgba(255, 176, 32, 0.15);
+  color: #d68f00;
+}
+
+.danger {
+  background-color: rgba(224, 82, 82, 0.15);
+  color: var(--status-danger);
+}
+
+.default {
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+}
